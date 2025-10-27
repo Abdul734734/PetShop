@@ -1,0 +1,87 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f9fc;
+  margin: 40px auto;
+  max-width: 700px;
+  padding: 20px;
+  color: #2d3436;
+}
+
+h1,
+h2 {
+  text-align: center;
+  color: #0d47a1;
+}
+
+form {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  margin-bottom: 30px;
+}
+
+label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #1e3799;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  margin-bottom: 15px;
+  border: 1px solid #b0bec5;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #0077b6;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #005f8a;
+}
+
+.pet-card {
+  background: #ffffff;
+  border-left: 5px solid #00b894;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  position: relative;
+}
+
+.pet-card p {
+  margin: 5px 0;
+}
+
+.pet-card form {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+}
+
+.delete-btn {
+  background-color: #d63031;
+}
+
+.delete-btn:hover {
+  background-color: #b71c1c;
+}
+
+hr {
+  border: none;
+  border-top: 1px solid #ddd;
+}
